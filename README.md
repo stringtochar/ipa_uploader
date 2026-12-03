@@ -7,10 +7,9 @@
 
 ### 下载
 
-- [**Android 版**](https://res.xbeautybay.com/xuploader/app-release.apk) – 手机端快速上传IPA，无需PC和购买秘钥
-- [**Windows 版**](https://xuploader.oss-cn-chengdu.aliyuncs.com/xuploader-v1.0.0.zip) – Windows上传IPA包，即付即传，无需购买秘钥
-- [**Windows 秘钥版**](https://res.xbeautybay.com/XUploader-ipa-win32-x64-1.0.5.zip) – Windows上传IPA包，需购买秘钥使用
-- [**Mac 版**](https://res.xbeautybay.com/XUploader-ipa-1.0.5.dmg) – 替代XCode上传，原生优化，不携带任何环境信息
+- [**Android 版**](https://ipa.xspot.top/) – 手机端快速上传IPA，无需PC和购买秘钥
+- [**Windows 版**](https://ipa.xspot.top/) – Windows上传IPA包，即付即传，无需购买秘钥
+- [**Windows 秘钥版**](https://ipa.xspot.top/) – Windows上传IPA包，需购买秘钥使用
 
 ---
 
@@ -105,14 +104,12 @@ Connect, easily solving **Guideline 4.3** rejections caused by upload environmen
 
 ### Download
 
-- [**Android**](https://res.xbeautybay.com/xuploader/app-release.apk) – Upload IPA directly on mobile, no PC or license
+- [**Android**](https://ipa.xspot.top/) – Upload IPA directly on mobile, no PC or license
 needed
-- [**Windows**](https://xuploader.oss-cn-chengdu.aliyuncs.com/xuploader-v1.0.0.zip) – Upload IPA on Windows,
+- [**Windows**](https://ipa.xspot.top/) – Upload IPA on Windows,
 pay‑per‑use, no license required
-- [**Windows (License)**](https://res.xbeautybay.com/XUploader-ipa-win32-x64-1.0.5.zip) – Upload IPA on Windows,
+- [**Windows (License)**](https://ipa.xspot.top/) – Upload IPA on Windows,
 requires purchased license
-- [**Mac**](https://res.xbeautybay.com/XUploader-ipa-1.0.5.dmg) – Replace Xcode upload, native optimized, carries no
-environment info
 
 ## Traditional Upload · Three Major Pain Points
 
